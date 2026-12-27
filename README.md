@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📇 PhoneBook
+# <img src="pic/telephone.png" alt="PhoneBook" width="38"> PhoneBook
 
 **Телефонная книга для Android: Room + RecyclerView**
 
