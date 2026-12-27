@@ -10,7 +10,7 @@
 ![RecyclerView](https://img.shields.io/badge/UI-RecyclerView-green)
 ![Material 3](https://img.shields.io/badge/Material-3-6750A4)
 
-<img src="pic/phonebook.gif" alt="Телефонная книга для Android" width="50%">
+<img src="pic/phonebook.gif" alt="Телефонная книга для Android" width="30%">
 </div>
 
 ---
