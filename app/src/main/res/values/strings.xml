@@ -23,4 +23,10 @@
     <string name="delete_message">Контакт «%1$s» будет удалён навсегда.</string>
     <string name="name_required">Введите имя</string>
     <string name="photo_error">Не удалось загрузить фото</string>
+
+    <!-- Диалог действий с контактом -->
+    <string name="call">Позвонить</string>
+    <string name="edit">Редактировать</string>
+    <string name="phone_missing">Номер не указан</string>
+    <string name="call_error">Не удалось выполнить звонок</string>
 </resources>
