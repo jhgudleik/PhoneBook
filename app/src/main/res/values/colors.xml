@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Цвета кругов с инициалами (когда аватар не выбран) -->
+    <array name="avatar_colors">
+        <item>#4E79A7</item>
+        <item>#F28E2B</item>
+        <item>#59A14F</item>
+        <item>#E15759</item>
+        <item>#B07AA1</item>
+        <item>#76B7B2</item>
+        <item>#EDC948</item>
+        <item>#FF9DA7</item>
+    </array>
+</resources>

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">PhoneBook</string>
+
+    <!-- Список контактов -->
+    <string name="search_hint">Поиск по контактам</string>
+    <string name="empty_contacts">Контактов пока нет.\nНажмите кнопку +, чтобы добавить</string>
+    <string name="empty_search">Ничего не найдено</string>
+    <string name="add_contact_desc">Добавить контакт</string>
+    <string name="avatar_desc">Аватар контакта</string>
+
+    <!-- Экран добавления / редактирования -->
+    <string name="new_contact">Новый контакт</string>
+    <string name="edit_contact">Редактирование контакта</string>
+    <string name="pick_photo">Выбрать фото</string>
+    <string name="hint_name">Имя</string>
+    <string name="hint_phone">Телефон</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_telegram">Telegram</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_title">Удалить контакт?</string>
+    <string name="delete_message">Контакт «%1$s» будет удалён навсегда.</string>
+    <string name="name_required">Введите имя</string>
+    <string name="photo_error">Не удалось загрузить фото</string>
+</resources>
